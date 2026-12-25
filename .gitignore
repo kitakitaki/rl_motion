@@ -1,0 +1,14 @@
+# Build output
+build/
+
+# Python virtual environments / caches
+.venv/
+scripts/.venv/
+__pycache__/
+*.py[cod]
+
+# Third-party model repository, cloned separately
+mujoco_menagerie/
+
+# Editor / OS
+.DS_Store
